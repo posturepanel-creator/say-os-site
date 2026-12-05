@@ -10,6 +10,8 @@ published: 2026-08-22
 
 # Can I wax, do microneedling, or treat a client who's on blood thinners?
 
+Part of: [the waxing and medication FAQ](/blog/waxing-peels-medication-faq-uk).
+
 Short answer: proceed with caution, and for anything that breaks the skin, don't proceed without checking first.
 
 Blood thinners (anticoagulants and antiplatelets) — warfarin, apixaban, rivaroxaban, clopidogrel, even regular low-dose aspirin — mean a client bruises and bleeds more easily and takes longer to clot. That changes the risk on a lot of treatments you'd otherwise do without thinking.

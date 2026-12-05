@@ -10,6 +10,8 @@ published: 2026-08-22
 
 # Do I need a patch test for a lash lift or brow lamination?
 
+See also: [Do you have to patch test every client in the UK? A salon owner's FAQ](/blog/do-you-have-to-patch-test-every-client-uk).
+
 Yes — and skipping it is one of the fastest ways to void your insurance. Lash lift and brow lamination solutions are perming products: thioglycolate-based creams strong enough to restructure hair, applied millimetres from the eye. A reaction there isn't a red patch on a forearm — it's swollen lids, chemical irritation, and in bad cases a trip to A&E.
 
 The standard UK insurers and training bodies expect:
