@@ -10,6 +10,8 @@ published: 2026-08-22
 
 # Can I wax a client who uses steroid creams or takes oral steroids?
 
+Part of: [the waxing and medication FAQ](/blog/waxing-peels-medication-faq-uk).
+
 Be very cautious — steroid-treated skin tears like tissue paper. Both topical corticosteroids (hydrocortisone, Betnovate, Dermovate, Eumovate) and long-term oral steroids (prednisolone) thin the skin and weaken the bond between its layers. Wax grips that fragile surface and can lift live skin away with the hair, leaving raw patches, bruising, and slow-healing wounds — the same mechanism as waxing over retinoids, but often worse because steroid thinning goes deeper.
 
 The working rules most UK insurers and training bodies expect:

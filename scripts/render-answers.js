@@ -289,7 +289,7 @@ function relatedSlugs(slug) {
 
 // ---- page template ------------------------------------------------------
 
-function pageHtml({ title, slug, categoryLabel, desc, drafted, published, heroH1, articleHtml, related }) {
+function pageHtml({ title, slug, categoryLabel, desc, drafted, published, heroH1, articleHtml, related, faqJsonLd }) {
   const canonical = `${SITE_URL}/blog/${slug}`;
   const pub = published && published !== "null" ? published : drafted;
   const escTitle = escapeHtml(title);
@@ -338,7 +338,11 @@ ${related.map((r) => `      <li><a href="${r.slug}">${escapeHtml(r.title)}</a></
     "dateModified": "${pub}",
     "mainEntityOfPage": "${canonical}"
   }
-  </script>
+  </script>${faqJsonLd ? `
+  <!-- FAQPage -->
+  <script type="application/ld+json">
+${faqJsonLd}
+  </script>` : ""}
   <script>
   window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}
   gtag('consent','default',{analytics_storage:'denied',ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'});
@@ -479,6 +483,24 @@ function main() {
     const desc = (data.description && String(data.description).trim()) || metaDescription(body) || title;
     const categoryLabel = CATEGORY_LABELS[data.category] || "Salon Guidance";
 
+    // Optional FAQPage JSON-LD sidecar: content/answers/{basename}.faq.json.
+    // Emitted verbatim (after JSON.parse validation) into <head> so pages that
+    // answer a set of questions carry FAQPage structured data. Pure-markdown
+    // atoms keep no JSON in the body.
+    let faqJsonLd = "";
+    const faqPath = path.join(SRC_DIR, file.replace(/\.md$/, ".faq.json"));
+    if (fs.existsSync(faqPath)) {
+      try {
+        const parsed = JSON.parse(fs.readFileSync(faqPath, "utf-8"));
+        faqJsonLd = JSON.stringify(parsed, null, 2)
+          .split("\n")
+          .map((l) => "  " + l)
+          .join("\n");
+      } catch (e) {
+        console.warn(`FAQ sidecar for ${slug} is invalid JSON — skipped: ${e.message}`);
+      }
+    }
+
     const out = pageHtml({
       title,
       slug,
@@ -489,6 +511,7 @@ function main() {
       heroH1,
       articleHtml: html,
       related,
+      faqJsonLd,
     });
     fs.writeFileSync(outPath, out, "utf-8");
     rendered++;

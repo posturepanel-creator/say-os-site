@@ -10,6 +10,8 @@ published: 2026-08-22
 
 # How often do clients need a patch test for hair colour in the UK?
 
+See also: [Do you have to patch test every client in the UK? A salon owner's FAQ](/blog/do-you-have-to-patch-test-every-client-uk).
+
 More often than most salons do them. Here's where the line actually sits.
 
 There is no single law that says "patch test every 6 months". What exists is a chain of liability: manufacturer instructions, your insurance policy, and negligence law. Most colour manufacturers (Wella, L'Oréal, Schwarzkopf) instruct a test 48 hours before *every* application or at minimum before the first application and after any break. Your insurer almost certainly requires you to follow manufacturer instructions — skip the test, and a reaction claim can void your cover entirely.

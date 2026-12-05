@@ -25,8 +25,9 @@
     "@type": "Article",
     "headline": "Can I do a pedicure on a client with a verruca?",
     "description": "Usually yes — but you work around it, never on it. A verruca is a plantar wart caused by human papillomavirus. It lives in the skin, sheds virus into…",
+    "image": "https://say-salon.com/blog/assets/say-og-default.jpg",
     "author": { "@type": "Organization", "name": "SAY-OS", "url": "https://say-salon.com" },
-    "publisher": { "@type": "Organization", "name": "SAY-OS", "url": "https://say-salon.com" },
+    "publisher": { "@type": "Organization", "name": "SAY-OS", "url": "https://say-salon.com", "logo": { "@type": "ImageObject", "url": "https://say-salon.com/logo.png" } },
     "datePublished": "2026-09-09",
     "dateModified": "2026-09-09",
     "mainEntityOfPage": "https://say-salon.com/blog/can-i-do-a-pedicure-on-a-client-with-a-verruca-uk"
@@ -36,13 +37,27 @@
   window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}
   gtag('consent','default',{analytics_storage:'denied',ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'});
   gtag('js',new Date());
-  window.sayLoadAnalytics=function(){if(window.__sayGaLoaded)return;window.__sayGaLoaded=true;gtag('consent','update',{analytics_storage:'granted'});gtag('config','G-QXYSM1LHV8');var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-QXYSM1LHV8';document.head.appendChild(s);};
+  window.sayLoadAnalytics=function(){if(window.__sayGaLoaded)return;window.__sayGaLoaded=true;gtag('consent','update',{analytics_storage:'granted'});gtag('config','G-SWCB3H6QEF');var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-SWCB3H6QEF';document.head.appendChild(s);};
   try{if(localStorage.getItem('say_consent_analytics')==='granted'){window.sayLoadAnalytics();}}catch(e){}
   </script>
   <link rel="stylesheet" href="blog.css">
   <link rel="stylesheet" href="/responsive.css">
   <script defer src="/oaiq.js?v=20260930"></script>
   <script defer src="/forward-utm.js"></script>
+  <!-- Google Preferred Sources button library — consent-gated via say_consent_analytics -->
+  <script>
+  (function(){
+    var _orig = window.sayLoadAnalytics;
+    window.sayLoadAnalytics = function(){
+      if (typeof _orig === "function") _orig();
+      if (window.__sayPrefSrcLoaded) return; window.__sayPrefSrcLoaded = true;
+      var s = document.createElement("script");
+      s.async = true; s.src = "https://news.google.com/swg/js/v1/publisher.js";
+      document.head.appendChild(s);
+    };
+    try { if (localStorage.getItem('say_consent_analytics') === 'granted') window.sayLoadAnalytics(); } catch(e){}
+  })();
+  </script>
 </head>
 <body>
 
@@ -57,6 +72,10 @@
 </header>
 
 <article class="blog-article">
+
+  <div class="preferred-source">
+    <div google-add-preferred-source-btn data-theme="dark" data-lang="en"></div>
+  </div>
 
   <p>Usually yes — but you work around it, never on it. A verruca is a plantar wart caused by human papillomavirus. It lives in the skin, sheds virus into the surrounding area, and spreads on damp surfaces, shared tools, and bare feet. It is not a reason to turn the client away; it is a reason to change how you work.</p>
 
