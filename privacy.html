@@ -183,14 +183,14 @@
       <tr><td>Twilio</td><td>SMS &amp; WhatsApp messaging</td><td>Phone numbers, message content</td><td>US</td></tr>
       <tr><td>Brevo</td><td>Transactional email (sent via n8n)</td><td>Email addresses, notification content</td><td>EU (France)</td></tr>
       <tr><td>Google (Gemini)</td><td>Automatic replies to salon WhatsApp enquiries</td><td>Incoming message text, salon services and opening times (no client names or contact details)</td><td>US</td></tr>
-      <tr><td>Firebase (FCM/APNs)</td><td>Push notifications (Android)</td><td>Device token, general notification text (no health details)</td><td>US</td></tr>
+      <tr><td>Firebase (FCM)</td><td>Push notifications (Android)</td><td>Device token, general notification text (no health details)</td><td>US</td></tr>
       <tr><td>ElevenLabs</td><td>Voice booking assistant for salon staff</td><td>Voice audio, salon ID</td><td>US</td></tr>
       <tr><td>n8n</td><td>Email workflow automation</td><td>Names, email addresses, booking and invite details (no health data)</td><td>EU</td></tr>
-      <tr><td>Sentry</td><td>Error monitoring</td><td>Error reports, anonymous user ID and role</td><td>US</td></tr>
+      <tr><td>Sentry</td><td>Error monitoring</td><td>Error reports, anonymous user ID and role</td><td>EU (Germany)</td></tr>
       <tr><td>Meta (Instagram, Facebook)</td><td>Salon social media publishing</td><td>Account tokens, posts, comments</td><td>US/EU</td></tr>
       <tr><td>Google Analytics</td><td>Usage analytics (app and website, after consent)</td><td>Usage events</td><td>US</td></tr>
       <tr><td>Vercel Analytics</td><td>Usage analytics (app, after consent, cookieless)</td><td>Anonymous page views</td><td>EU/US</td></tr>
-      <tr><td>PostHog</td><td>Website analytics (after consent)</td><td>Usage events</td><td>EU/US</td></tr>
+      <tr><td>PostHog</td><td>Website analytics and session recordings (after consent)</td><td>Usage events, anonymised IP, recordings of page interactions (kept 30 days)</td><td>EU</td></tr>
       <tr><td>OpenAI</td><td>Website advertising measurement (after consent, see 10.1)</td><td>Pixel identifier</td><td>US</td></tr>
     </table>
 
@@ -255,7 +255,7 @@
       <li><strong>App preferences</strong> — language, notification settings</li>
     </ul>
     <p>In the SAY app, Google Analytics and Vercel Analytics load only after you accept analytics in the cookie banner. Campaign tags from ad links are kept for your browsing session only, and are saved only once you consent.</p>
-    <p>The SAY app does not use advertising cookies or tracking pixels. On our marketing website (say-salon.com) we use analytics cookies (Google Analytics and PostHog) and one advertising-measurement pixel (see 10.1). These are optional, off by default, and load only after you consent. You can change or withdraw these choices at any time using the &ldquo;Cookie settings&rdquo; control on the site.</p>
+    <p>The SAY app does not use advertising cookies or tracking pixels. On our marketing website (say-salon.com) we use analytics cookies (Google Analytics and PostHog (including session recordings that show how pages are used, kept for 30 days)) and one advertising-measurement pixel (see 10.1). These are optional, off by default, and load only after you consent. You can change or withdraw these choices at any time using the &ldquo;Cookie settings&rdquo; control on the site.</p>
 
     <h3>10.1 Advertising measurement (OpenAI)</h3>
     <p>On our marketing website only, we use OpenAI as an advertising-measurement provider for our own ad campaigns:</p>
