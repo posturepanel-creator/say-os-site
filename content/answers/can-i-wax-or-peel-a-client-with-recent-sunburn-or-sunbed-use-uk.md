@@ -10,6 +10,8 @@ published: 2026-08-22
 
 # Can I wax, peel, or do IPL on a client with recent sunburn or a sunbed?
 
+Part of: [the waxing and medication FAQ](/blog/waxing-peels-medication-faq-uk).
+
 Not on freshly sun-exposed or burnt skin. Recent sun or a sunbed leaves the skin inflamed, sensitised, and full of active melanin — so waxing can strip burnt skin away, acids bite harder than expected, and IPL or laser can chase the pigment and cause burns or blistering. "I caught a bit of sun on holiday" is a contraindication, not a detail.
 
 The standard most UK insurers and training bodies follow:

@@ -10,6 +10,8 @@ published: 2026-08-22
 
 # Can I wax a client who uses retinol or tretinoin?
 
+Part of: [the waxing and medication FAQ](/blog/waxing-peels-medication-faq-uk).
+
 Not over any area where they've applied it. Retinol, retinaldehyde, and prescription tretinoin (Retin-A, Differin, adapalene) all speed up skin cell turnover, which leaves the surface thinner and more loosely bound than it looks. Wax grips that top layer and lifts it — so on retinised skin you can pull away live skin along with the hair, causing raw patches, bleeding, and post-inflammatory marks that can take weeks to settle.
 
 The standard most UK insurers and training bodies follow:

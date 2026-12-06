@@ -10,6 +10,8 @@ published: 2026-08-22
 
 # Can I wax, peel, or do facials on a client taking Roaccutane?
 
+Part of: [the waxing and medication FAQ](/blog/waxing-peels-medication-faq-uk).
+
 No — not waxing, not chemical peels, not microdermabrasion, and not most resurfacing facials. Roaccutane (isotretinoin) thins the skin and slows healing, so treatments that lift, strip, or abrade the surface can tear it, scar it, or leave permanent marks. This is one of the clearest contraindications in the treatment room, and "the client insisted" is not a defence if it goes wrong.
 
 The standard most UK insurers and training bodies follow:
