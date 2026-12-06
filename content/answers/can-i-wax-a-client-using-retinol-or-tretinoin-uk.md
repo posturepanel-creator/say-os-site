@@ -1,5 +1,6 @@
 ---
 title: "Can I wax a client who uses retinol or tretinoin?"
+titleSuffix: " | SAY Salon"
 slug: can-i-wax-a-client-using-retinol-or-tretinoin-uk
 category: safety-contraindication
 region: UK

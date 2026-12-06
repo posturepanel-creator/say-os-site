@@ -1,5 +1,6 @@
 ---
 title: "Can I treat a client with a thyroid condition?"
+titleSuffix: " | SAY Salon"
 slug: can-i-treat-a-client-with-a-thyroid-condition-uk
 category: safety-contraindication
 region: UK

@@ -1,5 +1,6 @@
 ---
 title: "Can I treat a client who scars with keloids?"
+titleSuffix: " | SAY Salon"
 slug: can-i-treat-a-client-prone-to-keloid-scarring-uk
 category: safety-contraindication
 region: UK

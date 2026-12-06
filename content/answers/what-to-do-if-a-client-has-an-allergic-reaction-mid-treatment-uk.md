@@ -1,5 +1,6 @@
 ---
-title: "How do I handle an allergic reaction mid-treatment?"
+title: "What do I do if a client has an allergic reaction mid-treatment?"
+titleSuffix: " | SAY Salon"
 slug: what-to-do-if-a-client-has-an-allergic-reaction-mid-treatment-uk
 category: safety-contraindication
 region: UK

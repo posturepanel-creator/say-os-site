@@ -1,5 +1,6 @@
 ---
 title: "Can I treat a client with diabetes in my salon?"
+titleSuffix: " | SAY Salon"
 slug: can-i-treat-a-client-with-diabetes-uk
 category: safety-contraindication
 region: UK

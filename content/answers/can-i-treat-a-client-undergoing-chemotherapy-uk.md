@@ -1,5 +1,6 @@
 ---
 title: "Can I treat a client who is undergoing chemotherapy?"
+titleSuffix: " | SAY Salon"
 slug: can-i-treat-a-client-undergoing-chemotherapy-uk
 category: safety-contraindication
 region: UK

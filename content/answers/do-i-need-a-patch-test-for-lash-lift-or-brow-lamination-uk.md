@@ -1,5 +1,6 @@
 ---
-title: "Do I patch test for a lash lift or brow lamination?"
+title: "Do I need a patch test for a lash lift or brow lamination?"
+titleSuffix: " | SAY Salon"
 slug: do-i-need-a-patch-test-for-lash-lift-or-brow-lamination-uk
 category: safety-contraindication
 region: UK

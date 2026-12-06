@@ -1,5 +1,6 @@
 ---
 title: "Can I massage a client with osteoporosis?"
+titleSuffix: " | SAY Salon"
 slug: can-i-massage-a-client-with-osteoporosis-uk
 category: safety-contraindication
 region: UK

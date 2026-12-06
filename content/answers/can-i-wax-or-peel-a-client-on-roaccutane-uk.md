@@ -1,5 +1,6 @@
 ---
-title: "Can I wax, peel or do facials on Roaccutane?"
+title: "Can I wax, peel, or do facials on a client taking Roaccutane?"
+titleSuffix: " | SAY Salon"
 slug: can-i-wax-or-peel-a-client-on-roaccutane-uk
 category: safety-contraindication
 region: UK
