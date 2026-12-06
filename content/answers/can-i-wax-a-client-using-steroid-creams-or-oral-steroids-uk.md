@@ -1,5 +1,5 @@
 ---
-title: "Can I wax a client who uses steroid creams or takes oral steroids?"
+title: "Can I wax a client on steroid creams or oral steroids?"
 slug: can-i-wax-a-client-using-steroid-creams-or-oral-steroids-uk
 category: safety-contraindication
 region: UK

@@ -1,5 +1,5 @@
 ---
-title: "How often do clients need a patch test for hair colour in the UK?"
+title: "How often do clients need a hair colour patch test?"
 slug: how-often-patch-test-hair-colour-uk
 category: safety-contraindication
 region: UK

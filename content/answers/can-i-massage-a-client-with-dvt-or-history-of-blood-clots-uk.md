@@ -1,5 +1,5 @@
 ---
-title: "Can I massage a client with DVT or a history of blood clots?"
+title: "Can I massage a client with DVT or blood clots?"
 slug: can-i-massage-a-client-with-dvt-or-history-of-blood-clots-uk
 category: safety-contraindication
 region: UK

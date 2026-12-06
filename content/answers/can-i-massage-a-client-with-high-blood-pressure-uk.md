@@ -1,5 +1,5 @@
 ---
-title: "Can I do a massage on a client with high blood pressure?"
+title: "Can I massage a client with high blood pressure?"
 slug: can-i-massage-a-client-with-high-blood-pressure-uk
 category: safety-contraindication
 region: UK

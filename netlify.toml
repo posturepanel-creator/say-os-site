@@ -5,6 +5,12 @@
   command = "git fetch --unshallow 2>/dev/null || true; node scripts/render-answers.js && node scripts/generate-sitemap.js && node scripts/guard-analytics.js"
   publish = "."
 
+# IndexNow — after a successful production deploy, pings IndexNow (Bing + other
+# engines) with the page URLs changed in that deploy. Local plugin, zero deps.
+# Verify in Bing Webmaster Tools -> IndexNow; key file at /f2f748bf7e78a318040f1007705fe0ad.txt
+[[plugins]]
+  package = "/netlify/plugins/indexnow"
+
 [[redirects]]
   from = "/Blog/*"
   to = "/blog/:splat"

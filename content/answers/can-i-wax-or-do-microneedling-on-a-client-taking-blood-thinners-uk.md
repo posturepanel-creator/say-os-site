@@ -1,5 +1,5 @@
 ---
-title: "Can I wax, do microneedling, or treat a client who's on blood thinners?"
+title: "Can I wax or do microneedling on blood thinners?"
 slug: can-i-wax-or-do-microneedling-on-a-client-taking-blood-thinners-uk
 category: safety-contraindication
 region: UK

@@ -1,5 +1,5 @@
 ---
-title: "Can I treat a client with hepatitis B, hepatitis C or HIV?"
+title: "Can I treat a client with hepatitis B, C or HIV?"
 slug: can-i-treat-a-client-with-hepatitis-b-c-or-hiv-uk
 category: safety-contraindication
 region: UK

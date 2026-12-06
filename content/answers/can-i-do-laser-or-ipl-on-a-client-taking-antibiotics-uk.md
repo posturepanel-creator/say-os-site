@@ -1,5 +1,5 @@
 ---
-title: "Can I do laser or IPL on a client taking antibiotics? (UK)"
+title: "Can I do laser or IPL on a client on antibiotics?"
 slug: can-i-do-laser-or-ipl-on-a-client-taking-antibiotics-uk
 category: safety-contraindication
 region: UK

@@ -1,5 +1,5 @@
 ---
-title: "How do I build a staff rota that covers my busiest times?"
+title: "How do I build a staff rota for my busiest times?"
 slug: how-do-i-build-a-salon-rota-that-covers-my-busiest-times
 category: ops
 region: UK

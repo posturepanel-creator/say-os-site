@@ -1,5 +1,5 @@
 ---
-title: "Can I treat a client with a metal implant or joint replacement?"
+title: "Can I treat metal implants or joint replacements?"
 slug: can-i-treat-a-client-with-a-metal-implant-or-joint-replacement-uk
 category: safety-contraindication
 region: UK

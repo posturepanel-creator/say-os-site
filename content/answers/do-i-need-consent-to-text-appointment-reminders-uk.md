@@ -1,5 +1,5 @@
 ---
-title: "Do I need consent to text clients appointment reminders in the UK?"
+title: "Do I need consent to text appointment reminders?"
 slug: do-i-need-consent-to-text-appointment-reminders-uk
 category: ops
 region: UK

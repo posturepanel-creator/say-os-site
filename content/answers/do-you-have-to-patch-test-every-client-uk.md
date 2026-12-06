@@ -1,5 +1,5 @@
 ---
-title: "Do you have to patch test every client in the UK? A salon owner's FAQ"
+title: "Do you have to patch test every client? Salon FAQ"
 slug: do-you-have-to-patch-test-every-client-uk
 category: safety-contraindication
 region: UK

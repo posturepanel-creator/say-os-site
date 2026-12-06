@@ -1,5 +1,5 @@
 ---
-title: "Can I treat a client with ringworm, impetigo or scabies?"
+title: "Can I treat ringworm, impetigo or scabies?"
 slug: can-i-treat-a-client-with-ringworm-impetigo-or-scabies-uk
 category: safety-contraindication
 region: UK

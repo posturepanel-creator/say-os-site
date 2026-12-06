@@ -1,5 +1,5 @@
 ---
-title: "I'm pregnant — which salon treatments are safe for me to perform?"
+title: "Which salon treatments are safe to do while pregnant?"
 slug: can-i-keep-working-in-my-salon-while-pregnant-uk
 category: safety-contraindication
 region: UK

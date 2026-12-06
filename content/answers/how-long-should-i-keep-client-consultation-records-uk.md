@@ -1,5 +1,5 @@
 ---
-title: "How long should I keep client consultation and patch test records? (UK)"
+title: "How long to keep consultation & patch test records?"
 slug: how-long-should-i-keep-client-consultation-records-uk
 category: ops
 region: UK

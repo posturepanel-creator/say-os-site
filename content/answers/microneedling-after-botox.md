@@ -1,5 +1,5 @@
 ---
-title: "How long after botox can you have microneedling or a facial?"
+title: "How long after Botox can you have microneedling?"
 slug: microneedling-after-botox
 category: aftercare
 region: UK

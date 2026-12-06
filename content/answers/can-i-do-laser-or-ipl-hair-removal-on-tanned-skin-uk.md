@@ -1,5 +1,5 @@
 ---
-title: "Can I do laser or IPL hair removal on a client with a tan?"
+title: "Can I do laser or IPL hair removal on tanned skin?"
 slug: can-i-do-laser-or-ipl-hair-removal-on-tanned-skin-uk
 category: safety-contraindication
 region: UK

@@ -1,5 +1,5 @@
 ---
-title: "Which salon treatments need caution for a breastfeeding client?"
+title: "Which treatments need caution when breastfeeding?"
 slug: which-salon-treatments-need-caution-for-breastfeeding-clients-uk
 category: safety-contraindication
 region: UK

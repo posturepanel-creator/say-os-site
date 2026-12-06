@@ -1,5 +1,5 @@
 ---
-title: "Which salon treatments should I avoid on a pregnant client?"
+title: "Which salon treatments are unsafe during pregnancy?"
 slug: which-salon-treatments-are-unsafe-during-pregnancy-uk
 category: safety-contraindication
 region: UK

@@ -1,5 +1,5 @@
 ---
-title: "Can I treat a client on Mounjaro, Wegovy or another weight-loss injection?"
+title: "Can I treat a client on Mounjaro or Wegovy?"
 slug: can-i-treat-a-client-on-mounjaro-or-wegovy-uk
 category: safety-contraindication
 region: UK
