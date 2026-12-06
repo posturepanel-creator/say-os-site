@@ -5,7 +5,7 @@ category: ops
 region: UK
 drafted: 2026-09-15
 status: published
-published: 2026-10-07
+published: null
 description: "How long to keep salon consultation and patch test records: the England and Wales claims window, UK GDPR storage limits, and a documented retention schedule."
 ---
 

@@ -5,7 +5,7 @@ category: ops
 region: UK
 drafted: 2026-09-16
 status: published
-published: 2026-10-07
+published: null
 description: "When can a salon decline or postpone a treatment? Equality Act 2010 duties, reasonable adjustments, individual risk and consent — not unlawful blanket bans."
 ---
 
