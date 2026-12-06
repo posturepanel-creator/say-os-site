@@ -1,5 +1,5 @@
 ---
-title: "How do I record client allergies and reactions safely? (UK)"
+title: "How do I record client allergies and reactions safely?"
 slug: how-do-i-record-client-allergies-and-reactions-safely-uk
 category: safety-contraindication
 region: UK

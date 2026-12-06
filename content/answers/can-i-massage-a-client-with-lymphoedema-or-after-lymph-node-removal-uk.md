@@ -1,5 +1,6 @@
 ---
 title: "Can I massage a client with lymphoedema or after lymph node removal?"
+titleSuffix: " | SAY Salon"
 slug: can-i-massage-a-client-with-lymphoedema-or-after-lymph-node-removal-uk
 category: safety-contraindication
 region: UK

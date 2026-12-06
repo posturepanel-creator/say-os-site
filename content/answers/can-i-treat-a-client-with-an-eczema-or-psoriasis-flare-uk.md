@@ -1,5 +1,5 @@
 ---
-title: "Can I treat a client with an active eczema or psoriasis flare?"
+title: "Can I treat an eczema or psoriasis flare?"
 slug: can-i-treat-a-client-with-an-eczema-or-psoriasis-flare-uk
 category: safety-contraindication
 region: UK

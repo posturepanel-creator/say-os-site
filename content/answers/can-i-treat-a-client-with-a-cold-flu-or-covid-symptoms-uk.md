@@ -1,5 +1,5 @@
 ---
-title: "Can I treat a client who has a cold, flu or COVID symptoms?"
+title: "Can I treat a client with cold, flu or COVID?"
 slug: can-i-treat-a-client-with-a-cold-flu-or-covid-symptoms-uk
 category: safety-contraindication
 region: UK

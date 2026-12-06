@@ -1,5 +1,6 @@
 ---
 title: "Can I use microcurrent or radiofrequency on a client with a pacemaker?"
+titleSuffix: " | SAY Salon"
 slug: can-i-use-microcurrent-or-radiofrequency-on-a-client-with-a-pacemaker-uk
 category: safety-contraindication
 region: UK

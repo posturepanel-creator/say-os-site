@@ -1,5 +1,5 @@
 ---
-title: "Can I treat a client with dementia or who can't give informed consent?"
+title: "Can I treat a client with dementia who can't consent?"
 slug: can-i-treat-a-client-with-dementia-or-who-cant-consent-uk
 category: safety-contraindication
 region: UK

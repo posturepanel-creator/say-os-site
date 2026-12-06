@@ -1,5 +1,5 @@
 ---
-title: "Can I treat a client taking immunosuppressants or biologics?"
+title: "Can I treat clients on immunosuppressants/biologics?"
 slug: can-i-treat-a-client-on-immunosuppressants-or-biologics-uk
 category: safety-contraindication
 region: UK

@@ -1,5 +1,6 @@
 ---
 title: "Can I treat a client after recent surgery or over a new scar?"
+titleSuffix: " | SAY Salon"
 slug: can-i-treat-a-client-after-recent-surgery-or-over-a-new-scar-uk
 category: safety-contraindication
 region: UK

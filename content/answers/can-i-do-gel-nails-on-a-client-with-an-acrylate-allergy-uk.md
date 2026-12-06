@@ -1,5 +1,5 @@
 ---
-title: "Can I do gel nails on a client with an acrylate (HEMA) allergy? (UK)"
+title: "Can I do gel nails on a client with a HEMA allergy?"
 slug: can-i-do-gel-nails-on-a-client-with-an-acrylate-allergy-uk
 category: safety-contraindication
 region: UK

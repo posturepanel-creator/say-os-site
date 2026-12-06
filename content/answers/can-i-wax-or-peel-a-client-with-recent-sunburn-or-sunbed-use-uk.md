@@ -1,5 +1,5 @@
 ---
-title: "Can I wax, peel, or do IPL on a client with recent sunburn or a sunbed?"
+title: "Can I wax, peel or IPL sunburnt or sunbed skin?"
 slug: can-i-wax-or-peel-a-client-with-recent-sunburn-or-sunbed-use-uk
 category: safety-contraindication
 region: UK

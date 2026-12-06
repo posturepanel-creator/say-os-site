@@ -289,7 +289,11 @@ function relatedSlugs(slug) {
 
 // ---- page template ------------------------------------------------------
 
-function pageHtml({ title, slug, categoryLabel, desc, drafted, published, heroH1, articleHtml, related, faqJsonLd }) {
+function pageHtml({ title, slug, categoryLabel, desc, drafted, published, heroH1, articleHtml, related, faqJsonLd, titleSuffix }) {
+  // Per-page brand suffix. Default "| SAY". Pages that Microsoft Copilot cites
+  // keep their legacy "| SAY Salon" suffix via frontmatter `titleSuffix:` so the
+  // rendered <title> stays byte-identical and the citation is not lost.
+  const brandSuffix = (titleSuffix !== undefined && titleSuffix !== null && titleSuffix !== "") ? titleSuffix : " | SAY";
   const canonical = `${SITE_URL}/blog/${slug}`;
   const pub = published && published !== "null" ? published : drafted;
   const escTitle = escapeHtml(title);
@@ -310,7 +314,7 @@ ${related.map((r) => `      <li><a href="${r.slug}">${escapeHtml(r.title)}</a></
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   ${GEN_MARKER}
-  <title>${escTitle} | SAY Salon</title>
+  <title>${escTitle}${brandSuffix}</title>
   <meta name="description" content="${escDesc}">
   <link rel="canonical" href="${canonical}">
   <!-- Open Graph -->
@@ -372,7 +376,7 @@ ${faqJsonLd}
 <body>
 
 <nav class="blog-nav">
-  <a href="${SITE_URL}" class="blog-nav__logo"><img src="/logo.png" alt="" height="34" style="height:34px;width:auto;border-radius:8px">SAY<span>.</span></a>
+  <a href="${SITE_URL}" class="blog-nav__logo"><img src="/logo.png" alt="SAY" height="34" style="height:34px;width:auto;border-radius:8px">SAY<span>.</span></a>
   <a href="${APP_URL}" class="blog-nav__cta">Get Free Access</a>
 </nav>
 
@@ -512,6 +516,7 @@ function main() {
       articleHtml: html,
       related,
       faqJsonLd,
+      titleSuffix: data.titleSuffix,
     });
     fs.writeFileSync(outPath, out, "utf-8");
     rendered++;

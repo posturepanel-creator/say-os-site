@@ -1,5 +1,5 @@
 ---
-title: "Can I do a pedicure or apply gel over a fungal nail infection?"
+title: "Can I do a pedicure or gel over a fungal nail?"
 slug: can-i-do-a-pedicure-on-a-client-with-a-fungal-nail-infection-uk
 category: safety-contraindication
 region: UK

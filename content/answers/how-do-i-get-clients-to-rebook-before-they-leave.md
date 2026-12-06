@@ -1,5 +1,5 @@
 ---
-title: "How do I get clients to rebook before they leave the salon?"
+title: "How do I get clients to rebook before they leave?"
 slug: how-do-i-get-clients-to-rebook-before-they-leave
 category: ops
 region: UK

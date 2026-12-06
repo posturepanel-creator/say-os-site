@@ -1,5 +1,6 @@
 ---
 title: "Can I do a facial or wax on a client with an active cold sore?"
+titleSuffix: " | SAY Salon"
 slug: can-i-do-a-facial-on-a-client-with-a-cold-sore-uk
 category: safety-contraindication
 region: UK

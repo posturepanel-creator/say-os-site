@@ -1,5 +1,6 @@
 ---
 title: "Can I colour hair or tint lashes and brows for under-16s in the UK?"
+titleSuffix: " | SAY Salon"
 slug: can-i-colour-hair-or-tint-lashes-for-under-16s-uk
 category: safety-contraindication
 region: UK

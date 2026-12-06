@@ -1,5 +1,6 @@
 ---
 title: "Can I cut or colour hair for a client with head lice?"
+titleSuffix: " | SAY Salon"
 slug: can-i-cut-or-colour-hair-for-a-client-with-head-lice-uk
 category: safety-contraindication
 region: UK

@@ -1,5 +1,6 @@
 ---
 title: "Can I wax or massage a client with varicose veins?"
+titleSuffix: " | SAY Salon"
 slug: can-i-wax-or-massage-a-client-with-varicose-veins-uk
 category: safety-contraindication
 region: UK

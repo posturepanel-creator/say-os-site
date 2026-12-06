@@ -1,5 +1,6 @@
 ---
 title: "Can I do a pedicure on a client with a verruca?"
+titleSuffix: " | SAY Salon"
 slug: can-i-do-a-pedicure-on-a-client-with-a-verruca-uk
 category: safety-contraindication
 region: UK

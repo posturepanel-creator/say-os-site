@@ -1,5 +1,6 @@
 ---
 title: "Can I treat a client with ringworm, impetigo or scabies?"
+titleSuffix: " | SAY Salon"
 slug: can-i-treat-a-client-with-ringworm-impetigo-or-scabies-uk
 category: safety-contraindication
 region: UK

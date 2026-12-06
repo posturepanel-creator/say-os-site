@@ -1,5 +1,6 @@
 ---
 title: "Can I spray tan a client with asthma?"
+titleSuffix: " | SAY Salon"
 slug: can-i-spray-tan-a-client-with-asthma-uk
 category: safety-contraindication
 region: UK

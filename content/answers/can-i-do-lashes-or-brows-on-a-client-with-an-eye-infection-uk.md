@@ -1,5 +1,6 @@
 ---
 title: "Can I do lash or brow treatments on a client with an eye infection?"
+titleSuffix: " | SAY Salon"
 slug: can-i-do-lashes-or-brows-on-a-client-with-an-eye-infection-uk
 category: safety-contraindication
 region: UK

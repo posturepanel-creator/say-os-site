@@ -1,5 +1,6 @@
 ---
 title: "Can I wax or use laser/IPL over a mole?"
+titleSuffix: " | SAY Salon"
 slug: can-i-wax-or-laser-over-a-mole-uk
 category: safety-contraindication
 region: UK

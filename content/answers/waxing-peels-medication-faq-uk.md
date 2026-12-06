@@ -1,5 +1,5 @@
 ---
-title: "Waxing and peels on clients taking tretinoin, Roaccutane, steroids or blood thinners: UK salon FAQ"
+title: "Waxing & peels on medicated skin: UK salon FAQ"
 slug: waxing-peels-medication-faq-uk
 category: safety-contraindication
 region: UK
