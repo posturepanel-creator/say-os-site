@@ -50,7 +50,7 @@ Refer kindly and without alarm: "I'd get that looked at before we colour — a p
 
 ## A previous reaction to hair colour
 
-If a client has ever reacted to hair dye — itching, swelling, blistering or a rash after colour, or a reaction to a black henna tattoo — do not carry out a colour service on the strength of "it was only mild". A reaction can be worse the next time. Follow your product's instructions and your insurer's wording on patch testing, and record the outcome. See [how often clients need a patch test for hair colour](/blog/how-often-patch-test-hair-colour-uk).
+If a client has ever reacted to hair dye — itching, swelling, blistering or a rash after colour, or a reaction to a black henna tattoo — do not carry out a colour service on the strength of "it was only mild". A reaction can be worse the next time. Most colour manufacturers' instructions say not to colour a client who has reacted to hair dye before — follow them, and your insurer's wording, rather than relying on a new patch test. Record what you decided. See [how often clients need a patch test for hair colour](/blog/how-often-patch-test-hair-colour-uk).
 
 ## What to record on the client's file each visit
 
