@@ -148,12 +148,24 @@ function stripTrailingPitch(body) {
 
 // First paragraph text, trimmed to ~155 chars, for meta description.
 function metaDescription(body) {
+  // Skip leading breadcrumb / link-only paragraphs ("Part of:", "See also:", or
+  // a paragraph that is nothing but a markdown link) so the description comes
+  // from the first real content paragraph, and strip markdown link syntax
+  // ([text](url) -> text) from whatever paragraph is used.
+  const isBreadcrumb = (b) =>
+    /^Part of:/i.test(b) ||
+    /^See also:/i.test(b) ||
+    /^\[[^\]]+\]\([^)]+\)\.?$/.test(b);
   const firstPara = body
     .replace(/\r\n/g, "\n")
     .split("\n\n")
     .map((b) => b.trim())
-    .find((b) => b && !b.startsWith("#") && !/^[-*]\s/.test(b));
-  const text = (firstPara || "").replace(/[*`#]/g, "").replace(/\s+/g, " ").trim();
+    .find((b) => b && !b.startsWith("#") && !/^[-*]\s/.test(b) && !isBreadcrumb(b));
+  const text = (firstPara || "")
+    .replace(/\[([^\]]+)\]\([^)]+\)/g, "$1")
+    .replace(/[*`#]/g, "")
+    .replace(/\s+/g, " ")
+    .trim();
   if (text.length <= 155) return text;
   return text.slice(0, 152).replace(/\s+\S*$/, "") + "…";
 }
