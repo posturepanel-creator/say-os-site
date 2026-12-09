@@ -18,11 +18,11 @@ PPD (para-phenylenediamine) is the dye ingredient in most permanent and some sem
 
 **What to do**
 
-- Follow the manufacturer first. Most colour manufacturers' instructions say not to colour a client who has reacted to hair dye before. Check the product's instructions before anything else.
+- **Follow the manufacturer first.** Most colour manufacturers' instructions say not to colour a client who has reacted to hair dye before. Check the product's instructions before anything else.
 - **Check the ingredients, not the marketing.** "Ammonia-free" or "natural" does not mean PPD-free. Look for PPD, p-phenylenediamine or paraphenylenediamine on the label.
 - **Beware cross-reactivity.** Some PPD-allergic clients also react to related dyes such as PTD (toluene-2,5-diamine), so a "PPD-free" colour is not automatically suitable for them.
 - **Never tint brows or lashes with hair dye.** UK and EU labelling for PPD hair dyes says not to use them on eyelashes or eyebrows. Use only a product made for that purpose, and only if the client has no history of reaction.
-- A negative patch test does not cancel a past reaction. Reactions can be delayed by two to three days.
+- **A negative patch test does not cancel a past reaction.** Reactions can be delayed by two to three days.
 - **Decline and refer.** Suggest the client sees their GP about allergy patch testing before any further colour work.
 - **Record it.** Log the allergy, the product ingredients you checked and your decision on the client card.
 
@@ -40,5 +40,4 @@ Lower-risk alternatives such as a gloss, a toner or an ingredient-checked, non-P
 
 - [NHS — Hair dye reactions](https://www.nhs.uk/conditions/hair-dye-reactions/)
 - [NHS — Anaphylaxis](https://www.nhs.uk/conditions/anaphylaxis/)
-- British Association of Dermatologists — PPD allergy patient information
 - [UK Cosmetics Regulation — Annex III, PPD labelling](https://www.legislation.gov.uk/eur/2009/1223/annex/III/adopted)
