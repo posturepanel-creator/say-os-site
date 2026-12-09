@@ -1,0 +1,31 @@
+---
+title: "Can I treat a client who has been drinking alcohol?"
+slug: can-i-treat-a-client-who-has-been-drinking-alcohol-uk
+category: safety-contraindication
+region: UK
+drafted: 2026-12-01
+status: draft
+published: null
+---
+
+# Can I treat a client who has been drinking alcohol?
+
+Often yes for low-risk services, but not if the client is visibly intoxicated. Alcohol affects both whether they can give valid consent and how their skin and body respond.
+
+One drink before a manicure is not a problem. The concern is a client who is noticeably impaired: unsteady, slurred, drowsy, or unable to follow your questions. You cannot treat anyone without valid consent, and a person who cannot understand, retain and weigh the information you give them cannot give it at that moment. Capacity can be temporarily lost, and it is your job to notice.
+
+**What to do**
+
+- **Postpone, don't argue.** Calmly rebook rather than debating how much they have had. Keep your wording about the treatment and their safety, not their character.
+- **Be stricter for higher-risk services.** Alcohol dilates blood vessels and can increase bleeding, bruising and redness, and it can dull or distort pain response. Waxing, peels, microneedling, tattooing-type procedures, laser/IPL and anything needing the client to stay still deserve extra caution, even after a few drinks.
+- **Check the consultation, not just the breath.** Ask about medication taken with alcohol and any reaction history, and repeat the patch test or consent steps if they are not clearly alert.
+- **Apply the rule evenly.** Decide on observed impairment and risk in the moment, not assumptions about who "looks like" a drinker. Alcohol dependency is not treated as a disability under the Equality Act, but a related health condition might be, so assess the individual.
+- **Record it.** Note the reason, what you observed and the rebooking offered.
+
+Follow your insurer's wording and the manufacturer's instructions for each treatment. If the client is vulnerable or unsafe to leave, your priority is their safety, not completing the booking.
+
+## Sources
+
+- [Mental Capacity Act 2005, section 3 — inability to make decisions](https://www.legislation.gov.uk/ukpga/2005/9/section/3)
+- [Equality Act 2010 (Disability) Regulations 2010, regulation 3 — addictions excluded from disability](https://www.legislation.gov.uk/uksi/2010/2128/regulation/3)
+- [Equality Act 2010, Part 3 — services and public functions](https://www.legislation.gov.uk/ukpga/2010/15/part/3)
