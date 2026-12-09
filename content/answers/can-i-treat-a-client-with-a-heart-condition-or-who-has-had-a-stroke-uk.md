@@ -4,8 +4,8 @@ slug: can-i-treat-a-client-with-a-heart-condition-or-who-has-had-a-stroke-uk
 category: safety-contraindication
 region: UK
 drafted: 2026-12-03
-status: published
-published: 2026-12-09
+status: draft
+published: null
 ---
 
 # Can I treat a client with a heart condition or who has had a stroke?
