@@ -1,0 +1,22 @@
+---
+title: "Can I do nails on a client with an injured nail or infected cuticle?"
+slug: can-i-do-nails-on-a-client-with-a-nail-injury-or-infected-cuticle-uk
+category: safety-contraindication
+region: UK
+drafted: 2026-11-12
+status: draft
+published: null
+---
+
+# Can I do nails on a client with an injured nail or infected cuticle?
+
+Short answer: not on the affected nail. An infected or freshly injured nail is a local contraindication, so leave it alone and refer the client.
+
+The signs to look for are redness, swelling, heat, throbbing pain, pus around the cuticle or nail fold (paronychia), or a nail that is bruised, split, lifting or partly torn off.
+
+- **Infected cuticle or nail fold** — do not treat. Pushing, cutting, filing or applying product can drive bacteria deeper and spread infection to your tools and other clients. Advise the client to see their GP or pharmacist, especially if the redness is spreading or they feel unwell.
+- **Recent injury or bruising under the nail** — a dark bruise after a trauma needs time to settle. Do not apply gel, acrylic or wraps over it, because heat from the lamp, pressure and monomer can cause pain and hide changes underneath. Leave the nail bare until it has healed or a medical professional has looked at it.
+- **Broken skin without infection** — a minor, clean nick near unaffected nails is a judgement call. Avoid the area, use fresh disposable files, and don't use the cuticle nipper on that finger.
+- **Other fingers and toes** — you can usually treat the unaffected nails, as long as you can keep the affected one fully separate and the client is comfortable.
+
+Record what you saw, which nail was avoided and what you advised, so the next therapist knows. If a client later says you caused an infection, a dated note is your best protection.

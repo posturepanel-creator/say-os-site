@@ -1,0 +1,25 @@
+---
+title: "Can I do a facial on a client with active acne?"
+slug: can-i-do-a-facial-on-a-client-with-active-acne-uk
+category: safety-contraindication
+region: UK
+drafted: 2026-11-06
+status: draft
+published: null
+---
+
+# Can I do a facial on a client with active acne?
+
+Yes, in most cases — but acne is a treat-with-modification condition, not a contraindication, and the modification is the whole job. The line that matters is mild-to-moderate acne (comedones, small papules and pustules) versus severe inflammatory or cystic acne, which is a medical condition that belongs with a GP or dermatologist rather than in a beauty room.
+
+What UK insurers and training bodies generally expect:
+
+- **Consult first, every time.** Ask about current medication, recent treatments and how long the flare has lasted. Clients on isotretinoin (Roaccutane) have fragile, thinned skin and should not have waxing, peels, microdermabrasion or microneedling.
+- **Treat the skin, not the spot.** Use gentle cleansing, low-strength exfoliation (a mild salicylic or enzyme product) and soothing masks. Avoid heat, steam and heavy occlusive creams, which feed inflammation and congestion.
+- **Do not squeeze.** Extractions on inflamed pustules or cysts spread bacteria deeper, risk scarring and post-inflammatory pigmentation, and leave you handling broken skin. Limit extractions to ripe, superficial comedones, wearing gloves.
+- **Postpone over severe areas.** Widespread painful nodules, cysts, open or weeping lesions, or infected-looking skin means refer to a GP, not treat.
+- **Mind hygiene.** Fresh disposable tools and single-use applicators, and clean down properly between clients, because acne-prone skin breaks easily.
+
+The genuine nuance: hormonal and adult acne is often managed with prescription topicals such as retinoids, benzoyl peroxide or oral antibiotics, so a "clear" skin today may be photosensitive or reactive tomorrow. If you are unsure what a client is taking, a patch-tested, minimal facial is defensible; an aggressive one is not.
+
+Record what you saw, the products used and the client's own account of their medication before you start. Skin and medication details are health data under UK GDPR Article 9, so they need a secure client record rather than a note on the diary.
