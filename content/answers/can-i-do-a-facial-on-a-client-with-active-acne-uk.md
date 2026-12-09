@@ -4,13 +4,15 @@ slug: can-i-do-a-facial-on-a-client-with-active-acne-uk
 category: safety-contraindication
 region: UK
 drafted: 2026-11-06
-status: draft
-published: null
+status: published
+published: 2026-12-09
 ---
 
 # Can I do a facial on a client with active acne?
 
 Yes, in most cases — but acne is a treat-with-modification condition, not a contraindication, and the modification is the whole job. The line that matters is mild-to-moderate acne (comedones, small papules and pustules) versus severe inflammatory or cystic acne, which is a medical condition that belongs with a GP or dermatologist rather than in a beauty room.
+
+On the day, the decision is the practitioner's; what follows is guidance, not medical advice.
 
 What UK insurers and training bodies generally expect:
 
@@ -23,3 +25,9 @@ What UK insurers and training bodies generally expect:
 The genuine nuance: hormonal and adult acne is often managed with prescription topicals such as retinoids, benzoyl peroxide or oral antibiotics, so a "clear" skin today may be photosensitive or reactive tomorrow. If you are unsure what a client is taking, a patch-tested, minimal facial is defensible; an aggressive one is not.
 
 Record what you saw, the products used and the client's own account of their medication before you start. Skin and medication details are health data under UK GDPR Article 9, so they need a secure client record rather than a note on the diary.
+
+**Related guidance**
+
+- [Waxing or peels on a client on Roaccutane](/blog/can-i-wax-or-peel-a-client-on-roaccutane-uk)
+- [Facials on a client with rosacea](/blog/can-i-treat-a-client-with-rosacea-uk)
+- [Treating an eczema or psoriasis flare](/blog/can-i-treat-a-client-with-an-eczema-or-psoriasis-flare-uk)

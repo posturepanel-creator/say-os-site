@@ -1,17 +1,18 @@
 ---
-title: "Can I massage a client with sciatica or a slipped disc?"
-titleSuffix: " | SAY Salon"
+title: "Can I massage a client with sciatica?"
 slug: can-i-massage-a-client-with-sciatica-or-a-slipped-disc-uk
 category: safety-contraindication
 region: UK
 drafted: 2026-12-08
-status: draft
-published: null
+status: published
+published: 2026-12-09
 ---
 
 # Can I massage a client with sciatica or a slipped disc?
 
 Short answer: usually yes, with lighter pressure and careful positioning — but only if there are no red-flag symptoms, and never as treatment for the nerve problem itself.
+
+On the day, the decision is the practitioner's; what follows is guidance, not medical advice.
 
 Sciatica is a symptom (nerve irritation, often from a disc prolapse), not a diagnosis, and most cases settle on their own. Gentle massage of the surrounding muscles is generally considered low risk. Refusing every client with a long-term back condition is hard to defend under the Equality Act 2010, where it may count as a disability.
 
@@ -29,3 +30,9 @@ What to adapt:
 - fever, unexplained weight loss, a recent fall, or a history of cancer alongside the back pain
 
 If the pain is severe and new, rebook once they have been assessed. Record what you asked, what you adapted, and what the client told you.
+
+**Related guidance**
+
+- [Massage for a client with osteoporosis](/blog/can-i-massage-a-client-with-osteoporosis-uk)
+- [Massage with varicose veins](/blog/can-i-wax-or-massage-a-client-with-varicose-veins-uk)
+- [Massage with high blood pressure](/blog/can-i-massage-a-client-with-high-blood-pressure-uk)

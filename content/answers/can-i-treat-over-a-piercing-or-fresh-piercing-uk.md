@@ -4,13 +4,15 @@ slug: can-i-treat-over-a-piercing-or-fresh-piercing-uk
 category: safety-contraindication
 region: UK
 drafted: 2026-11-27
-status: draft
-published: null
+status: published
+published: 2026-12-09
 ---
 
 # Can I treat over a piercing or a fresh piercing?
 
 Short answer: never treat over a fresh or irritated piercing, and for a healed one, remove the jewellery or work around it. If the client can't or won't remove it, the treatment area changes.
+
+On the day, the decision is the practitioner's; what follows is guidance, not medical advice.
 
 **Fresh piercings (still healing)** are open wounds. Body piercings can take 6 weeks to over a year to heal fully, so "it's been a few weeks" is not enough. Do not wax, massage, peel, microneedle, spray tan or use laser/IPL on or near the site. You risk infection, delayed healing and scarring, and you could introduce bacteria to the wound.
 
@@ -26,3 +28,9 @@ Short answer: never treat over a fresh or irritated piercing, and for a healed o
 **Record it.** Note the piercing's location, whether it is healed, and what the client agreed (jewellery removed, area avoided). Under UK data protection rules, keep consultation notes accurate and only as long as needed.
 
 Never remove a client's jewellery yourself. Ask them to do it.
+
+**Related guidance**
+
+- [Treating after recent surgery or over a new scar](/blog/can-i-treat-a-client-after-recent-surgery-or-over-a-new-scar-uk)
+- [Waxing, massage or spray tan over a new tattoo](/blog/can-i-wax-massage-or-spray-tan-over-a-new-tattoo-uk)
+- [Microcurrent or radiofrequency with a pacemaker](/blog/can-i-use-microcurrent-or-radiofrequency-on-a-client-with-a-pacemaker-uk)

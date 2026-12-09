@@ -1,16 +1,18 @@
 ---
-title: "Can I do lash treatments on a client who wears contact lenses or has had eye surgery?"
+title: "Lashes with contact lenses or after eye surgery?"
 slug: can-i-do-lash-treatments-on-a-client-who-wears-contact-lenses-or-has-had-eye-surgery-uk
 category: safety-contraindication
 region: UK
 drafted: 2026-12-04
-status: draft
-published: null
+status: published
+published: 2026-12-09
 ---
 
 # Can I do lash treatments on a client who wears contact lenses or has had eye surgery?
 
 **Contact lenses: usually yes. Recent eye surgery: not without written clearance from the surgeon.** The two are often lumped together, but they carry very different risk.
+
+On the day, the decision is the practitioner's; what follows is guidance, not medical advice.
 
 **Contact lens wearers**
 - Lenses are not a contraindication for extensions, lifts or tints, but ask the client to **remove them before the appointment** and bring a case and glasses. Eyes stay closed for a long time, and fumes from adhesive or lift solution can build up behind a lens and irritate the eye.
@@ -27,3 +29,9 @@ published: null
 - Redness, pain, watering or vision changes during or after a treatment mean stop, rinse per your protocol, and refer to a GP, pharmacist or eye casualty.
 
 If in doubt, reschedule. A delayed booking costs you far less than an eye injury claim.
+
+**Related guidance**
+
+- [Lashes or brows with an eye infection](/blog/can-i-do-lashes-or-brows-on-a-client-with-an-eye-infection-uk)
+- [Patch testing for lash lifts and brow lamination](/blog/do-i-need-a-patch-test-for-lash-lift-or-brow-lamination-uk)
+- [Treating after recent surgery or over a new scar](/blog/can-i-treat-a-client-after-recent-surgery-or-over-a-new-scar-uk)

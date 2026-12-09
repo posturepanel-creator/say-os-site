@@ -4,13 +4,15 @@ slug: can-i-treat-a-client-who-has-been-drinking-alcohol-uk
 category: safety-contraindication
 region: UK
 drafted: 2026-12-01
-status: draft
-published: null
+status: published
+published: 2026-12-09
 ---
 
 # Can I treat a client who has been drinking alcohol?
 
 Often yes for low-risk services, but not if the client is visibly intoxicated. Alcohol affects both whether they can give valid consent and how their skin and body respond.
+
+On the day, the decision is the practitioner's; what follows is guidance, not medical advice.
 
 One drink before a manicure is not a problem. The concern is a client who is noticeably impaired: unsteady, slurred, drowsy, or unable to follow your questions. You cannot treat anyone without valid consent, and a person who cannot understand, retain and weigh the information you give them cannot give it at that moment. Capacity can be temporarily lost, and it is your job to notice.
 
@@ -23,6 +25,12 @@ One drink before a manicure is not a problem. The concern is a client who is not
 - **Record it.** Note the reason, what you observed and the rebooking offered.
 
 Follow your insurer's wording and the manufacturer's instructions for each treatment. If the client is vulnerable or unsafe to leave, your priority is their safety, not completing the booking.
+
+**Related guidance**
+
+- [Treating a client who can't consent](/blog/can-i-treat-a-client-with-dementia-or-who-cant-consent-uk)
+- [When you can refuse to treat a client](/blog/can-i-refuse-to-treat-a-client-uk)
+- [How long to keep consultation records](/blog/how-long-should-i-keep-client-consultation-records-uk)
 
 ## Sources
 
