@@ -20,6 +20,10 @@ const ENDPOINT = "https://api.indexnow.org/indexnow";
 
 // Map a changed repo file to its canonical https URL, or null if it is not a page.
 function fileToUrl(f) {
+  // The /pitch deck is deliberately noindex (meta + X-Robots-Tag) and kept out
+  // of the sitemap — never submit it to IndexNow, or we would ask the engines
+  // to index a page we are telling them not to.
+  if (f.startsWith("pitch/")) return null;
   // Blog atoms are generated from markdown — a changed .md means its page changed.
   if (f.startsWith("content/answers/") && f.endsWith(".md")) {
     return `https://${SITE}/blog/${f.slice("content/answers/".length, -3)}`;
