@@ -68,3 +68,18 @@
   for = "/responsive.css"
   [headers.values]
     Cache-Control = "public, max-age=0, must-revalidate"
+
+# Sage 2027 pitch deck — public to anyone with the link, but kept out of search
+# indexes. The page already carries a <meta name="robots" noindex> tag; these
+# X-Robots-Tag headers extend the same directive to every /pitch asset,
+# including the PDF (a meta tag cannot cover a non-HTML file). Not in nav or
+# sitemap; also excluded from the IndexNow submitter.
+[[headers]]
+  for = "/pitch"
+  [headers.values]
+    X-Robots-Tag = "noindex, nofollow, noarchive, nosnippet"
+
+[[headers]]
+  for = "/pitch/*"
+  [headers.values]
+    X-Robots-Tag = "noindex, nofollow, noarchive, nosnippet"

@@ -1,0 +1,23 @@
+
+*{box-sizing:border-box}body{margin:0;background:#071910;color:#fcfaf1;font:1rem/1.55 system-ui,sans-serif}
+main{width:min(96%,max(660px,calc((100svh - 148px)*16/9)),1500px);margin:auto}
+header,nav,.buttons{display:flex;align-items:center;gap:12px}header,nav{justify-content:space-between;min-height:70px}
+h1{font:1.9rem Georgia,serif;letter-spacing:1px;color:#dbb969;margin:0;display:flex;gap:18px;align-items:center}
+h1 span{font:400 .93rem system-ui;letter-spacing:0;color:#fcfaf1}
+a{color:#efd08c;text-underline-offset:4px}
+header a,button,select{color:inherit;font:500 .94rem system-ui}
+header a{padding:9px 0;color:#efd08c}
+#slide{display:block;width:100%;aspect-ratio:16/9;box-shadow:0 4px 24px #0003;touch-action:pan-y pinch-zoom}
+button,select{cursor:pointer;background:transparent;border:1px solid #53705e;padding:0 17px;border-radius:6px;min-height:44px}
+select{appearance:none;max-width:100%;padding:0 36px 0 12px;background:#0f2818 url("data:image/svg+xml,%3Csvg width='12' height='8' viewBox='0 0 12 8' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M1 1l5 5 5-5' stroke='%23fff' fill='none' stroke-width='1.5'/%3E%3C/svg%3E") no-repeat right 12px center;min-width:0;text-overflow:ellipsis}
+button:hover,select:hover{border-color:#dbb969}button:disabled{cursor:default;opacity:.55}#next{background:#dabb77;color:#071910;border-color:#dabb77;min-width:94px}#next:hover{background:#efd08c}
+.buttons{flex-shrink:0}#count{font-variant-numeric:tabular-nums;color:#e6e7db;min-width:66px;text-align:center;font-size:.94rem}
+details{border-top:1px solid #375440;padding:12px 0 38px}summary{cursor:pointer;color:#e8d4a8;font-size:.94rem;width:fit-content}
+article{max-width:43rem;margin:auto;font-size:1.07rem;color:#eff3e8}
+article a{display:inline-block;margin:6px 12px 3px 0;font-size:.96rem}
+p{margin:8px 0 17px}h2{font:2.05rem/1.12 Georgia,serif;margin:21px 0;color:#eed398}h3{margin:15px 0 0;font:500 1.15rem system-ui;color:#dfc98f}
+:focus-visible{outline:3px solid #f6d073;outline-offset:3px}
+@media(max-width:760px){main{width:100%}header,nav,details{padding-left:5%;padding-right:5%}header{min-height:62px}nav{flex-direction:column-reverse;gap:12px;padding-block:12px}select,.buttons{width:100%}.buttons{justify-content:space-between}h1{gap:10px}h1 span,header a{font-size:.875rem}button{padding:0 12px}h2{font-size:1.8rem}}
+
+.section{font-size:.88rem;letter-spacing:1px;color:#dfc98f}
+@media print{header a,nav,details{display:none}}
