@@ -31,6 +31,8 @@ const CORE_PAGES = [
   { path: "/advanced-skin-readiness-check/", file: "advanced-skin-readiness-check/index.html", changefreq: "monthly", priority: "0.7" },
   { path: "/salon-software-london/", file: "salon-software-london/index.html", changefreq: "monthly", priority: "0.8" },
   { path: "/beauty-passport/", file: "beauty-passport/index.html", changefreq: "monthly", priority: "0.8" },
+  { path: "/tools", file: "tools/index.html", changefreq: "monthly", priority: "0.7" },
+  { path: "/tools/salon-software-cost-calculator", file: "tools/salon-software-cost-calculator/index.html", changefreq: "monthly", priority: "0.8" },
   { path: "/links", file: "links.html", changefreq: "monthly", priority: "0.5" },
   { path: "/aesthetics", file: "aesthetics.html", changefreq: "weekly", priority: "0.9" },
   { path: "/privacy", file: "privacy.html", changefreq: "yearly", priority: "0.3" },
