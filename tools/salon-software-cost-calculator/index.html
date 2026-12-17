@@ -1,0 +1,347 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<title>Salon Software Cost Calculator — SAY</title>
+<meta name="description" content="Free, private calculator: compare what your current salon booking software costs — subscription, commission and per-staff fees — with SAY Standard at £79/month. No sign-up.">
+<link rel="canonical" href="https://say-salon.com/tools/salon-software-cost-calculator/">
+<meta property="og:title" content="Salon Software Cost Calculator — SAY">
+<meta property="og:description" content="Compare your current salon software costs with SAY Standard at £79/month. Private, instant, no sign-up — nothing you type is saved or sent anywhere.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="SAY">
+<meta property="og:url" content="https://say-salon.com/tools/salon-software-cost-calculator/">
+<meta property="og:image" content="https://say-salon.com/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;500;600&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/tools/tools.css">
+<link rel="stylesheet" href="/responsive.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "Salon Software Cost Calculator",
+  "applicationCategory": "BusinessApplication",
+  "operatingSystem": "Web",
+  "url": "https://say-salon.com/tools/salon-software-cost-calculator/",
+  "description": "Compare your current salon booking software costs — base subscription, booking commission and per-staff/calendar fees — with SAY Standard at £79/month. Private and instant; nothing entered is stored or sent.",
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "GBP" },
+  "isAccessibleForFree": true,
+  "publisher": { "@type": "Organization", "name": "SAY-OS", "legalName": "Servicesforyou Ltd", "url": "https://say-salon.com" }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    { "@type": "Question", "name": "How much does SAY cost?", "acceptedAnswer": { "@type": "Answer", "text": "SAY Standard is £79 a month: up to 500 clients, unlimited bookings and up to 5 active team members, with no commission on bookings and no per-booking fees. There is a free plan to start." } },
+    { "@type": "Question", "name": "Is anything I type saved?", "acceptedAnswer": { "@type": "Answer", "text": "No. The calculator runs entirely in your browser. Nothing you enter is saved or sent anywhere, and there is no sign-up or email gate to see your result." } },
+    { "@type": "Question", "name": "What costs continue after switching?", "acceptedAnswer": { "@type": "Answer", "text": "A charge only disappears if you cancel it. Card payment processing runs through your own provider either way, and any tool you keep still costs what it costs. The calculator asks you to include those on both sides so the comparison is honest." } }
+  ]
+}
+</script>
+<script>
+window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}
+gtag('consent','default',{analytics_storage:'denied',ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'});
+gtag('js',new Date());
+window.sayLoadAnalytics=function(){if(window.__sayGaLoaded)return;window.__sayGaLoaded=true;gtag('consent','update',{analytics_storage:'granted'});gtag('config','G-SWCB3H6QEF');var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-SWCB3H6QEF';document.head.appendChild(s);};
+try{if(localStorage.getItem('say_consent_analytics')==='granted'){window.sayLoadAnalytics();}}catch(e){}
+</script>
+<script defer src="/oaiq.js?v=20260930"></script>
+<script defer src="/forward-utm.js"></script>
+</head>
+<body>
+<div class="toolbar"><div class="wrap"><a class="logo" href="https://say-salon.com">SAY</a></div></div>
+
+<main class="wrap">
+  <span class="private-note">SAY · Free salon tools</span>
+  <h1>Would switching to SAY cost less?</h1>
+  <p class="lede">Use last month's invoice to compare what your booking software costs with SAY Standard at £79 a month. Enter every figure on the same VAT basis.</p>
+  <p class="privacy">Private and instant. Nothing you enter is saved or sent anywhere — and there's no sign-up to see your result.</p>
+
+  <hr class="rule">
+
+  <div class="layout">
+    <div class="inputs">
+
+      <section class="card" aria-labelledby="plan-h">
+        <h2 id="plan-h">Your salon</h2>
+        <p class="card-intro">So we only show a SAY figure when SAY Standard would actually fit. Leave blank if you're not sure.</p>
+        <div class="field"><label for="team">Active team members</label><span class="hint" id="h-team">People with their own bookable calendar.</span>
+          <div class="money"><input id="team" type="text" inputmode="numeric" autocomplete="off" placeholder="0" aria-describedby="h-team"></div></div>
+        <div class="field"><label for="clients">Clients on your books</label><span class="hint" id="h-clients">Roughly how many client records you keep.</span>
+          <div class="money"><input id="clients" type="text" inputmode="numeric" autocomplete="off" placeholder="0" aria-describedby="h-clients"></div></div>
+        <div class="field"><label for="locations">Locations</label><span class="hint" id="h-locations">How many salons or sites you run.</span>
+          <div class="money"><input id="locations" type="text" inputmode="numeric" autocomplete="off" placeholder="1" aria-describedby="h-locations"></div></div>
+      </section>
+
+      <section class="card" aria-labelledby="cost-h">
+        <h2 id="cost-h">Last month's software bill</h2>
+        <p class="card-intro">Leave unused items blank. Count each charge once. Leave out card processing fees that stay the same.</p>
+
+        <div class="field" id="row-base"><label for="base">Base software subscription</label><span class="hint" id="h-base">Your platform's flat monthly fee, before commission or extras.</span>
+          <div class="money"><span class="sign" aria-hidden="true">£</span><input id="base" type="text" inputmode="decimal" autocomplete="off" placeholder="0" aria-describedby="h-base"></div></div>
+
+        <div class="field"><label for="commissionMode">Booking commission paid to the platform</label>
+          <select id="commissionMode" aria-label="How to enter booking commission">
+            <option value="total">I know the total in pounds</option>
+            <option value="rate">Work it out from a percentage</option>
+          </select></div>
+
+        <div class="field" id="row-fee"><label for="fee">Commission paid</label><span class="hint" id="h-fee">The total commission from your statement, across all rates.</span>
+          <div class="money"><span class="sign" aria-hidden="true">£</span><input id="fee" type="text" inputmode="decimal" autocomplete="off" placeholder="0" aria-describedby="h-fee"></div></div>
+
+        <div class="field" id="row-rate-new" hidden><label for="newRate">New-client commission</label><span class="hint" id="h-new">Rate charged on new clients, and the booking value it applied to.</span>
+          <div class="pair">
+            <div class="money"><span class="sign" aria-hidden="true">%</span><input id="newRate" type="text" inputmode="decimal" autocomplete="off" placeholder="rate" aria-label="New-client commission rate (%)" aria-describedby="h-new"></div>
+            <div class="money"><span class="sign" aria-hidden="true">£</span><input id="newSales" type="text" inputmode="decimal" autocomplete="off" placeholder="sales" aria-label="New-client booking value (£)" aria-describedby="h-new"></div>
+          </div></div>
+
+        <div class="field" id="row-rate-ret" hidden><label for="retRate">Returning-client commission</label><span class="hint" id="h-ret">Rate charged on returning clients (often lower, sometimes nil), and the booking value it applied to. Leave blank if there's one rate.</span>
+          <div class="pair">
+            <div class="money"><span class="sign" aria-hidden="true">%</span><input id="retRate" type="text" inputmode="decimal" autocomplete="off" placeholder="rate" aria-label="Returning-client commission rate (%)" aria-describedby="h-ret"></div>
+            <div class="money"><span class="sign" aria-hidden="true">£</span><input id="retSales" type="text" inputmode="decimal" autocomplete="off" placeholder="sales" aria-label="Returning-client booking value (£)" aria-describedby="h-ret"></div>
+          </div></div>
+
+        <p class="question" style="font-size:19px;margin:22px 0 14px">Does your booking software charge extra for each team member or bookable calendar?</p>
+        <div class="field"><label for="staffMode">How it's charged</label>
+          <select id="staffMode" aria-label="How per-staff or per-calendar software fees are charged">
+            <option value="total">A total monthly amount</option>
+            <option value="calendars">Per extra paid calendar</option>
+          </select></div>
+
+        <div class="field" id="row-staffTotal"><label for="staffTotal">Extra software fees for team members / calendars</label><span class="hint" id="h-staff">The monthly total your platform adds for extra staff calendars. Exclude wages, staff commission and physical chair rent.</span>
+          <div class="money"><span class="sign" aria-hidden="true">£</span><input id="staffTotal" type="text" inputmode="decimal" autocomplete="off" placeholder="0" aria-describedby="h-staff"></div></div>
+
+        <div class="field" id="row-calendars" hidden><label for="calCount">Extra paid calendars × monthly charge</label><span class="hint" id="h-cal">E.g. two calendars are included and you pay £10 each for three more → enter 3 and £10. Exclude wages, staff commission and chair rent.</span>
+          <div class="pair">
+            <div class="money"><input id="calCount" type="text" inputmode="numeric" autocomplete="off" placeholder="how many" aria-label="Number of extra paid calendars" aria-describedby="h-cal"></div>
+            <div class="money"><span class="sign" aria-hidden="true">£</span><input id="calRate" type="text" inputmode="decimal" autocomplete="off" placeholder="each / month" aria-label="Monthly charge per extra calendar (£)" aria-describedby="h-cal"></div>
+          </div></div>
+
+        <div class="field" id="row-extra"><label for="extra">Other platform fees</label><span class="hint" id="h-extra">Paid add-ons you use and any cancellation / no-show charges the platform took from you. Exclude client payments to you.</span>
+          <div class="money"><span class="sign" aria-hidden="true">£</span><input id="extra" type="text" inputmode="decimal" autocomplete="off" placeholder="0" aria-describedby="h-extra"></div></div>
+
+        <p class="running-total"><span>Current monthly software cost</span><strong id="running">£0</strong></p>
+      </section>
+
+      <section class="card" aria-labelledby="after-h">
+        <h2 id="after-h">After switching</h2>
+        <div class="field" id="row-keep"><label for="keep">Other monthly costs alongside SAY</label><span class="hint" id="h-keep">Anything you'd still pay with SAY: a tool you keep, replacement software for a feature you'd lose, or a change in card-processing cost. A charge only disappears if you cancel it. Leave blank if none.</span>
+          <div class="money"><span class="sign" aria-hidden="true">£</span><input id="keep" type="text" inputmode="decimal" autocomplete="off" placeholder="0" aria-describedby="h-keep"></div></div>
+      </section>
+
+      <section class="card" aria-labelledby="opt-h">
+        <h2 id="opt-h">Optional</h2>
+        <div class="field" id="row-regular"><label for="regular">Commission paid on existing clients</label><span class="hint" id="h-regular">Part of the commission above, shown separately — never added twice.</span>
+          <div class="money"><span class="sign" aria-hidden="true">£</span><input id="regular" type="text" inputmode="decimal" autocomplete="off" placeholder="0" aria-describedby="h-regular"></div>
+          <p class="check-note" id="regular-check" role="status">Existing-client commission can't be more than the total commission. Check the two figures.</p></div>
+        <div class="field" id="row-profit"><label for="profit">Amount left from one appointment</label><span class="hint" id="h-profit">After products, variable wages, payment fees and other direct costs.</span>
+          <div class="money"><span class="sign" aria-hidden="true">£</span><input id="profit" type="text" inputmode="decimal" autocomplete="off" placeholder="0" aria-describedby="h-profit"></div></div>
+      </section>
+    </div>
+
+    <div class="results">
+      <section class="card" aria-live="polite">
+        <p class="total-label">Current monthly software cost</p>
+        <p class="total-figure" id="total">—</p>
+        <p class="total-sub" id="detail"></p>
+
+        <div class="compare" id="compare">
+          <div class="compare-cell"><p class="cell-label">Estimated with SAY</p><p class="cell-figure" id="after">—</p></div>
+          <div class="compare-cell"><p class="cell-label">Change vs current</p><p class="cell-figure gold" id="pct">—</p></div>
+        </div>
+
+        <div class="verdict" id="verdict-wrap">
+          <p id="result">Enter last month's figures and the comparison appears here.</p>
+          <p class="verdict-sub" id="year"></p>
+        </div>
+
+        <div class="enquiry" id="enquiry" hidden>
+          <p id="enquiry-text"></p>
+          <a class="btn-secondary" id="enquiry-cta" href="mailto:contact@say-salon.com?subject=Pricing%20for%20a%20larger%20salon">Talk to us about your salon</a>
+        </div>
+
+        <a class="btn-primary" id="cta" href="https://app.say-salon.com/register?utm_source=tools&utm_medium=web&utm_campaign=cost_calculator">Start free</a>
+      </section>
+
+      <section class="card"><p class="total-label">Existing clients</p><p class="separate-text" id="portion"><span class="muted">Add the existing-client figure and it shows here, kept separate from the total.</span></p></section>
+
+      <section class="card"><p class="total-label">What covers the £79?</p><p class="separate-text" id="cover"><span class="muted">Add the amount left from one appointment to see how many would cover £79.</span></p></section>
+
+      <section class="card">
+        <p class="total-label">How to read this</p>
+        <p class="separate-text">A software charge only disappears if you cancel it — include any fee you keep on both sides. Card payment processing runs through your own provider either way. Wages, staff commission and physical chair rent stay outside this comparison. It assumes the same bookings and income, and leaves out switching time, changes in demand and the value of your time. An annual figure is the same month twelve times. SAY Standard is £79 with no VAT added at present.</p>
+        <button class="example" id="example" type="button">Try a fictional example</button>
+        <p class="hint" id="demo" style="margin-top:10px"></p>
+      </section>
+
+      <button class="reset" id="reset" type="button">Reset</button>
+    </div>
+  </div>
+
+  <footer class="tool-footer">
+    <p class="standard">SAY Standard £79/month. Start free.</p>
+    <p>A flat monthly subscription — no commission on bookings and no per-booking fees. You keep your own payment provider.</p>
+    <div class="foot-links">
+      <a href="/tools/">All free tools</a>
+      <a href="/pricing">Pricing</a>
+      <a href="/features">Features</a>
+      <a href="/privacy">Privacy</a>
+      <a href="/terms">Terms</a>
+    </div>
+    <p class="legal">© 2026 SAY-OS by Servicesforyou Ltd · Registered in England and Wales, company no. 11636155</p>
+  </footer>
+</main>
+
+<!-- Consent Banner -->
+<div id="say-consent-banner" style="display:none;position:fixed;bottom:0;left:0;right:0;z-index:9998;padding:16px;">
+  <div style="max-width:640px;margin:0 auto;background:#183222;border:1px solid rgba(201,169,97,0.12);border-radius:20px;padding:24px;box-shadow:0 20px 60px rgba(0,0,0,0.5);font-family:Outfit,sans-serif;">
+    <h3 style="font-family:Cormorant Garamond,serif;font-weight:600;font-size:18px;color:#EDE5D4;margin:0 0 6px;">Your privacy, your choice</h3>
+    <p style="font-size:13px;line-height:1.6;color:#D4C5A9;margin:0 0 16px;">We use optional technologies you control by category: analytics (Google Analytics and PostHog) to understand how the site is used, and advertising measurement (OpenAI) to measure our ads. Each is off until you allow it and can be changed any time in Cookie settings. Nothing non-essential loads before you choose. The calculator itself works with analytics off, and never sends the figures you type. <a href="/privacy" style="color:#C9A961;text-decoration:underline;text-underline-offset:2px;">Privacy Policy</a></p>
+    <div style="display:flex;gap:12px;flex-wrap:wrap;">
+      <button onclick="sayConsentChoose('denied')" style="flex:1;min-width:140px;padding:12px;border-radius:12px;font-size:13px;font-weight:500;color:#EDE5D4;background:transparent;border:1px solid rgba(150,160,151,0.20);cursor:pointer;">Reject analytics</button>
+      <button onclick="sayConsentChoose('granted')" style="flex:1;min-width:140px;padding:12px;border-radius:12px;font-size:13px;font-weight:500;color:#0F2818;background:#C9A961;border:1px solid #C9A961;cursor:pointer;">Accept analytics</button>
+    </div>
+  </div>
+</div>
+<script>
+(function(){var KEY='say_consent_analytics';var stored=null;try{stored=localStorage.getItem(KEY);}catch(e){}if(stored!=='granted'&&stored!=='denied'){document.getElementById('say-consent-banner').style.display='block';}window.sayConsentChoose=function(choice){try{localStorage.setItem(KEY,choice);}catch(e){}if(choice==='granted'&&window.sayLoadAnalytics)window.sayLoadAnalytics();document.getElementById('say-consent-banner').style.display='none';if(choice==='granted'){try{sayTrack('tool_view');}catch(e){}}};})();
+</script>
+
+<script src="./calc.js"></script>
+<script>
+(function(){
+  var C = window.SAYCalc, $ = function(id){ return document.getElementById(id); };
+  var started = false;
+  window.sayTrack = function(name){
+    try { if (localStorage.getItem('say_consent_analytics') === 'granted' && typeof window.gtag === 'function') window.gtag('event', name, { tool: 'salon-software-cost-calculator' }); } catch(e){}
+  };
+  try { window.sayTrack('tool_view'); } catch(e){}
+
+  function labelOf(id){ var el=$(id); var f=el&&el.closest('.field'); var l=f&&f.querySelector('label'); return l?l.textContent:id; }
+
+  var moneyIds=['base','fee','newSales','retSales','staffTotal','calRate','extra','keep','regular','profit'];
+  var rateIds=['newRate','retRate'];
+  var countIds=['team','clients','locations','calCount'];
+  var allIds = moneyIds.concat(rateIds).concat(countIds);
+
+  function showRow(id,on){ var e=$('row-'+id); if(e) e.hidden = !on; }
+
+  function update(){
+    var commissionMode = $('commissionMode').value;
+    var staffMode = $('staffMode').value;
+    showRow('fee', commissionMode==='total');
+    showRow('rate-new', commissionMode==='rate');
+    showRow('rate-ret', commissionMode==='rate');
+    showRow('regular', commissionMode==='total');     // existing-client is derived in rate mode
+    showRow('staffTotal', staffMode==='total');
+    showRow('calendars', staffMode==='calendars');
+
+    var bad=[], filled={};
+    function hidden(id){ var r=$('row-'+ ({fee:'fee',newRate:'rate-new',newSales:'rate-new',retRate:'rate-ret',retSales:'rate-ret',regular:'regular',staffTotal:'staffTotal',calCount:'calendars',calRate:'calendars'}[id]||id)); return r && r.hidden; }
+    function pmoney(id){ if(hidden(id)){ $(id).setAttribute('aria-invalid','false'); return 0; } var r=C.parsePounds($(id).value); $(id).setAttribute('aria-invalid',String(r.invalid)); if(r.invalid) bad.push(labelOf(id)); if(!r.empty&&!r.invalid) filled[id]=true; return r.invalid?0:r.pence; }
+    function prate(id){ if(hidden(id)){ $(id).setAttribute('aria-invalid','false'); return 0; } var r=C.parseRate($(id).value); $(id).setAttribute('aria-invalid',String(r.invalid)); if(r.invalid) bad.push(labelOf(id)); if(!r.empty&&!r.invalid) filled[id]=true; return r.invalid?0:r.bp; }
+    function pcount(id){ var r=C.parseCount($(id).value); $(id).setAttribute('aria-invalid',String(r.invalid)); if(r.invalid) bad.push(labelOf(id)); if(!r.empty&&!r.invalid) filled[id]=true; return r.invalid?null:r.count; }
+
+    var state = {
+      team: hidden('team')?null:pcount('team'),
+      clients: pcount('clients'),
+      locations: pcount('locations'),
+      basePence: pmoney('base'),
+      commissionMode: commissionMode,
+      feePence: pmoney('fee'),
+      newRateBp: prate('newRate'), newSalesPence: pmoney('newSales'),
+      retRateBp: prate('retRate'), retSalesPence: pmoney('retSales'),
+      regularPence: pmoney('regular'),
+      staffMode: staffMode,
+      staffTotalPence: pmoney('staffTotal'),
+      calCount: staffMode==='calendars' ? pcount('calCount') : ($('calCount').setAttribute('aria-invalid','false'), null),
+      calRatePence: pmoney('calRate'),
+      extraPence: pmoney('extra'),
+      keepPence: pmoney('keep'),
+      profitPence: pmoney('profit'),
+      filled: {
+        base: filled.base, fee: filled.fee, newRate: filled.newRate, newSales: filled.newSales,
+        retRate: filled.retRate, retSales: filled.retSales,
+        staff: staffMode==='total' && filled.staffTotal,
+        calendars: staffMode==='calendars' && (filled.calCount || filled.calRate),
+        extra: filled.extra
+      }
+    };
+
+    var res = C.compute(state);
+    var set = function(id,x){ $(id).textContent = x; if(id==='total') $('running').textContent = (x && x!=='—') ? x : '£0'; };
+
+    // reset outputs
+    ['after','pct','year','detail','portion'].forEach(function(id){ set(id,'—'); });
+    $('enquiry').hidden = true;
+    $('compare').hidden = false;
+    $('verdict-wrap').hidden = false;
+    $('result').className = '';
+    $('regular-check').classList.toggle('show', state.commissionMode==='total' && filled.regular && filled.fee && state.regularPence > state.feePence);
+
+    if (bad.length) { $('result').className='bad'; set('result','Check '+bad.join(', ')+'. Use positive amounts or zero, up to two decimals, and rates of 0–100%.'); set('total','—'); return; }
+    if (!res.ok) { $('result').className='bad'; set('result',res.error); set('total','—'); return; }
+    if (!res.anyCost) { set('total','—'); set('result','Enter your current costs. If you pay nothing, enter 0.'); set('detail',''); return; }
+
+    // Current cost + breakdown (always honest, shown even in enquiry mode)
+    set('total', C.money(res.currentPence));
+    set('detail', 'Current bill = '+C.money(state.basePence)+' subscription + '+C.money(res.feePence)+' commission + '+C.money(res.staffPence)+' per-calendar fees + '+C.money(state.extraPence)+' other platform fees.');
+
+    // Existing-client portion
+    set('portion', filled.regular || (state.commissionMode==='rate' && res.existingPence>0)
+      ? C.money(res.existingPence) + (res.existingPctStr ? ' · '+res.existingPctStr+' of your commission' : ' in commission')
+      : 'Add the existing-client figure and it shows here, kept separate from the total.');
+
+    // Appointment cover
+    set('cover', state.profitPence>0
+      ? Math.ceil(C.SAY_STANDARD_PENCE/state.profitPence)+' appointment(s) at '+C.money(state.profitPence)+' left each would cover the £79 subscription.'
+      : 'Add the amount left from one appointment to see how many would cover £79.');
+
+    if (res.exceeds) {
+      // Larger than Standard — never show a misleading SAY saving.
+      $('compare').hidden = true; $('verdict-wrap').hidden = true; $('enquiry').hidden = false;
+      set('enquiry-text','Your salon looks larger than SAY Standard’s published plan (up to 5 team members, 500 clients, one location). We don’t want to show you a saving that might not hold at your size — tell us about your salon and we’ll price it with you.');
+      window.sayTrack('calc_complete'); return;
+    }
+
+    // SAY comparison
+    set('after', C.money(res.sayCostPence));
+    set('pct', res.direction==='same' ? 'The same' : res.pctStr+' '+res.direction);
+    if (res.direction==='lower') { $('result').innerHTML = 'With SAY, your estimated monthly cost is <span class="amount">'+C.money(res.diffPence)+' lower</span>.'; set('year','Over 12 identical months, that’s '+C.money(res.annualPence)+' less a year.'); }
+    else if (res.direction==='higher') { $('result').innerHTML = 'With SAY, your estimated monthly cost is <span class="amount">'+C.money(-res.diffPence)+' higher</span>. Honest answer: on fees alone, SAY isn’t cheaper for you.'; set('year','Over 12 identical months, that’s '+C.money(-res.annualPence)+' more a year — the case then rests on time and records, not price.'); }
+    else { set('result','With SAY, your estimated monthly cost is the same.'); set('year','No difference over 12 identical months.'); }
+
+    if (!res.planKnown) { set('year', ($('year').textContent||'') + ' Assumes you fit Standard: up to 5 team members, 500 clients, one location.'); }
+    if (res.direction==='higher' && state.profitPence>0 && res.coverIncreaseCount) { set('cover', $('cover').textContent + ' To cover just the increase, you’d need '+res.coverIncreaseCount+' more appointment(s).'); }
+
+    window.sayTrack('calc_complete');
+  }
+
+  function onInput(){ if(!started){ started=true; window.sayTrack('calc_start'); } update(); }
+
+  function load(example){
+    var data = example ? { base:'40', newRate:'15', newSales:'800', retRate:'0', retSales:'200', keep:'10', regular:'', profit:'40', team:'2', clients:'120', locations:'1' } : {};
+    allIds.forEach(function(id){ $(id).value = data[id] || ''; });
+    $('commissionMode').value = example ? 'rate' : 'total';
+    $('staffMode').value = 'total';
+    $('demo').textContent = example ? 'Fictional figures loaded. Reset before entering your own.' : '';
+    update();
+  }
+
+  allIds.forEach(function(id){ $(id).addEventListener('input', onInput); });
+  $('commissionMode').addEventListener('change', update);
+  $('staffMode').addEventListener('change', update);
+  $('example').addEventListener('click', function(){ load(true); });
+  $('reset').addEventListener('click', function(){ load(false); });
+  $('cta').addEventListener('click', function(){ window.sayTrack('cta_click'); });
+  update();
+})();
+</script>
+</body>
+</html>
