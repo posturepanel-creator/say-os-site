@@ -90,6 +90,20 @@ async function main() {
     await ctx.close();
   }
 
+  // ---- 3b. Count fields accept thousands separators ("1,200" clients) ----
+  {
+    const { ctx, page } = await newPage();
+    await page.goto(base + PAGE, { waitUntil: "domcontentloaded" });
+    await page.fill("#base", "100"); await page.fill("#clients", "1,200");
+    await page.waitForTimeout(80);
+    ok("comma client count is valid, not an error", (await page.getAttribute("#clients", "aria-invalid")) === "false");
+    ok("1,200 clients (>500) still triggers enquiry", !(await page.$eval("#enquiry", (e) => e.hidden)));
+    await page.fill("#clients", "1 200");
+    await page.waitForTimeout(80);
+    ok("spaced client count is valid, not an error", (await page.getAttribute("#clients", "aria-invalid")) === "false");
+    await ctx.close();
+  }
+
   // ---- 4. Privacy: no external data, no stored figures ----
   {
     const { ctx, page } = await newPage();

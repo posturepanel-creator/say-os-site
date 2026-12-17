@@ -46,11 +46,13 @@
     return { empty: false, invalid: false, bp: Math.round(n * 100) };
   }
   function parseCount(raw) {
-    var s = String(raw == null ? "" : raw).trim();
+    // Counts are whole numbers but people type them with thousands separators
+    // ("1,200" clients) or spaces ("1 200") — accept both, like parsePounds.
+    var s = String(raw == null ? "" : raw).trim().replace(/\s/g, "");
     if (s === "") return { empty: true, invalid: false, count: null };
-    var ok = /^\d{1,7}$/.test(s);
-    var n = Number(s);
-    if (!ok || !isFinite(n) || n < 0) return { empty: false, invalid: true, count: null };
+    var ok = /^(?:\d{1,3}(?:,\d{3})+|\d+)$/.test(s);
+    var n = Number(s.replace(/,/g, ""));
+    if (!ok || !isFinite(n) || n < 0 || n > 9999999) return { empty: false, invalid: true, count: null };
     return { empty: false, invalid: false, count: n };
   }
 

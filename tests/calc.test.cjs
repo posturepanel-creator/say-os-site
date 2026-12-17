@@ -26,10 +26,16 @@ test("parseRate: 0–100 only, 2 decimals", () => {
   assert.deepEqual(R(""), { empty: true, invalid: false, bp: 0 });
 });
 
-test("parseCount: non-negative integers", () => {
+test("parseCount: non-negative integers, with thousands separators", () => {
   assert.equal(N("5").count, 5);
-  assert.equal(N("5.5").invalid, true);
+  assert.equal(N("1200").count, 1200);
+  assert.equal(N("1,200").count, 1200);   // comma thousands separator
+  assert.equal(N("1 200").count, 1200);   // space thousands separator
+  assert.equal(N("12,345").count, 12345);
+  assert.equal(N("5.5").invalid, true);   // counts are whole numbers
+  assert.equal(N("12,00").invalid, true); // malformed grouping
   assert.equal(N("-1").invalid, true);
+  assert.equal(N("abc").invalid, true);
   assert.equal(N("").empty, true);
 });
 
